@@ -1,0 +1,90 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+!.claude/hooks/lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+.jbeval/
+output.txt
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# Secrets
+*.pem
+*.key
+secrets/
+
+# Workspace session notes (per-session, not versioned)
+**/.session-notes
+
+# Per-project learning data (generated at runtime)
+.claude/learning/
+.claude/rules/learned-instincts.md
+
+# Internal docs (not for distribution)
+/docs/01-kailash-vibe-cc-internals/
+
+# Generated script outputs (sdk-users examples)
+**/scripts/data/
+**/scripts/outputs/
+**/scripts/*.log
+
+# Added by /sync from loom@e488c0d (2026-05-22T12:16:45Z) — F14 multi-operator-coc gitignore_additions
+.claude/operator-id
+.coc-fetch-cache
+.claude/learning/codify-lease.json
+.claude/logs/
+
+# Hook artifact — journal-write-guard skip log
+workspaces/*/.journal-skipped.log
+
+# >>> coc:gitignore_additions — managed by loom /sync; do not edit between markers >>>
+.claude/operator-id
+.coc-fetch-cache
+.claude/learning/codify-lease.json
+.claude/logs/
+**/.journal-skipped.log
+.session-notes
+.session-notes.d/
+.session-notes.shared.md
+/workspaces/*
+!/workspaces/_template/
+# <<< coc:gitignore_additions <<<
