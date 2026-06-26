@@ -112,6 +112,29 @@ For frontend projects, additionally deploy:
 
 Red team the analysis with agents until they confirm no gaps remain in research, plans, and user flows.
 
+### Output-Completeness Gate (MUST — verify ALL compulsory outputs before declaring complete)
+
+Before reporting `/analyze` complete, MECHANICALLY verify EVERY compulsory output tree exists AND is populated — not just the trees you chose to build. Tracking only self-selected deliverables is the documented failure mode (a phase once shipped "complete" with `03-user-flows/` empty). Run the check; do not assume:
+
+```bash
+for d in 01-analysis 02-plans 03-user-flows; do
+  n=$(find "workspaces/<project>/$d" -name '*.md' ! -name '.gitkeep' 2>/dev/null | wc -l)
+  [ "$n" -ge 1 ] && echo "OK   $d ($n files)" || echo "MISSING  $d — BLOCK: do not declare complete"
+done
+# specs/ may live at workspaces/<project>/specs OR repo-root specs/ (corpus uses both) — either satisfies
+s=$(find "workspaces/<project>/specs" specs -name '_index.md' 2>/dev/null | wc -l)
+[ "$s" -ge 1 ] && echo "OK   specs (_index.md present)" || echo "MISSING  specs/_index.md — BLOCK: do not declare complete"
+```
+
+ALL of these are compulsory (none optional):
+
+- `01-analysis/` — research + synthesis + the red-team report
+- `02-plans/` — the plan / ratified decisions
+- **`03-user-flows/` — WHO the users are, WHAT they need, HOW they use it, WHAT makes them happy. MUST exist and MUST precede `/todos`.** Feature planning without user-flows is a wild-goose chase around features no one validated.
+- `specs/` with `_index.md` — domain truth (per `rules/specs-authority.md`).
+
+Declaring the phase complete with any tree empty is BLOCKED. User-flows is co-equal with research, not a last/optional step — and it gates `/todos`.
+
 ### Journal (MUST — phase-complete gate)
 
 Before reporting `/analyze` complete, create journal entries for journal-worthy findings produced this phase:

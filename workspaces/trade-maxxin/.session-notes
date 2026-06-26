@@ -1,0 +1,62 @@
+# Session Notes — 2026-06-26 (UI/UX plan → /todos approved → pedagogical commit)
+
+## Where we are
+`/analyze` and **`/todos` are COMPLETE and founder-APPROVED**. The full project is decomposed into a
+value-ranked, wave-sequenced todo ledger. Next phase: **`/implement`**, which MUST drain **W0 first** (the C3
+framework import-sweep is the GO/NO-GO gate — nothing in W1+ merges until C3 = GO). Single-operator mode.
+This session's work is committed to `main` as a **pedagogical example** (workspaces/ + .session-notes
+un-gitignored on purpose; a future loom /sync would restore those ignores).
+
+## Read first (in order)
+1. `todos/active/00-WAVE-PLAN.md` — the master index: wave taxonomy (W0–W6), wave-declaration (invariant
+   counts + inter-wave gates), coverage checklist, top-3, and the two **founder-gate decisions (both ratified)**.
+2. `todos/active/W0-foundation.md` → `W6-fund-provisional.md` — 195 todos total. **W0 is BLOCKING** (7 forks →
+   C3 sweep → skeleton → design tokens). W1 (89 todos) is the Phase-0 crypto-paper backend MVP.
+3. `02-plans/01-uiux-design-build-plan.md` — the **RATIFIED** UI/UX design+build plan (D1–D13 approved); §7 is
+   the UI build-wave sequence the todo waves W2/W3/W4 implement.
+4. `02-plans/00-decisions-ratified.md` — binding founder overrides (D-RT1–4, single-operator).
+5. `specs/11-kailash-architecture.md` §4.1 (must-build ledger) + §6 (the 7 open forks W0 resolves) + §7 (phases).
+
+## Founder decisions this session (both RATIFIED 2026-06-26)
+- **UI/UX plan D1–D13** — ratified as recommended (journal/0008). Vite SPA · dark-only v1 · lightweight-charts ·
+  TanStack · WCAG AA+3 AAA-safety · minimal Evolve v1 · `/i-audit` from Wave 1.
+- **/todos Decision 1 (macro feeds)** — **OVERRIDE: no deferment** → W1-89 macro/alt feeds are `[V1]` in W1a
+  (Phase-0), NOT deferred to W3. The founder runs macro theses from day one.
+- **/todos Decision 2 (adapters)** — **RATIFIED as recommended**: v1 = 4 adapters (Crypto/Bybit-testnet,
+  FX/OANDA, Equity/Alpaca, ETF/Alpaca); **Hyperliquid = Phase-2** (W5-03). C6/C8 suites enumerate the four.
+
+## Wave sequence (value-ranked; W0–W4 detailed, W5–W6 provisional)
+W0 Foundation (BLOCKING: forks→C3 GO/NO-GO→skeleton→tokens) → W1 Phase-0 backend MVP (leakage-free spine is
+the moat; W1-87 bitemporal write→read is the #1 test) → W2 Phase-0 UI + "discuss with me" narration →
+W3 Phase-1 multi-asset + HITL live (Rung 2) → W4 Phase-2 evolve + bounded autonomy (Rung 3) →
+W5/W6 productize + fund (PROVISIONAL, re-shard at their gate).
+
+## Outstanding ledger (forest)
+| ID | Item | Value-anchor | Status |
+| -- | ---- | ------------ | ------ |
+| F1 | Build trade-maxxin (Phase-0 crypto paper MVP) | brief + scoping D1–D4 | **/todos APPROVED → next is `/implement`, drain W0 (C3) first** |
+| F2 | Upstream the /analyze completeness gate | journal/0004–0007 | **DONE — loom#675 (direct) + terrene-foundation/kailash-coc-claude-py#93 (canonical USE-template route, journal/0010). Closeable.** |
+| F3 | File `agent-reasoning.md` Rule-5 phantom-import fix | journal/0002 | **BLOCKED** — needs explicit user confirm + a verify-against-installed-wheel step first (NOT authorized; out of scope per journal/0007 + 0010). |
+
+## In-flight / committed state
+- This session committed the FULL workspace + `.claude/` gate artifacts (analyze-completeness hook + rule +
+  command-gate + fixtures) + UI/UX plan + 195-todo ledger + journals 0008/0009/0010 to `main` (pedagogical
+  snapshot). `.gitignore` had `/workspaces/*` + `**/.session-notes` + `.session-notes*` removed (the managed
+  `coc:gitignore_additions` block was edited — a future /sync restores it).
+- GitHub issue filed this session: **terrene-foundation/kailash-coc-claude-py#93** (USE-template, scrubbed,
+  cross-refs loom#675). Authorization receipt: journal/0010 (5-condition cross-repo exception).
+
+## Traps
+- **C3 is the first `/implement` shard and a GO/NO-GO gate.** ML + PACT were NOT installed at analysis time;
+  DataFlow had version skew; several "framework-provided" capabilities may flip to "must-build" once the pinned
+  wheels are probed. Resolve the 7 forks (`specs/11 §6`) BEFORE C3 pins versions. No W1+ todo merges before GO.
+- **Macro feeds moved to W1a** (Decision 1 override) — W1-89 is now `[V1]`, not the PHASE-2 default the plan
+  was drafted with. W3-10 (cross-asset/macro feature family) consumes the W1a feed.
+- `specs/` is workspace-relative (`workspaces/trade-maxxin/specs/`), NOT repo-root.
+- Multi-operator guards are OFF (single-operator); journal/coordination writes are unguarded.
+- The two pedagogical `.gitignore` un-ignores will be reverted by any future loom `/sync` (managed block).
+
+## Open questions for the human
+- Close loom#675 + kailash-coc-claude-py#93 as the gate lands upstream, or leave open pending Gate-1?
+- F3 (agent-reasoning Rule-5 fix): file it (needs verify-against-wheel first), or drop it?
+- Begin `/implement` at W0 (C3 sweep) next session?

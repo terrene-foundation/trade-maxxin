@@ -52,8 +52,7 @@ htmlcov/
 *.key
 secrets/
 
-# Workspace session notes (per-session, not versioned)
-**/.session-notes
+# Workspace session notes — TRACKED for this pedagogical example (normally gitignored)
 
 # Per-project learning data (generated at runtime)
 .claude/learning/
@@ -82,9 +81,7 @@ workspaces/*/.journal-skipped.log
 .claude/learning/codify-lease.json
 .claude/logs/
 **/.journal-skipped.log
-.session-notes
-.session-notes.d/
-.session-notes.shared.md
-/workspaces/*
-!/workspaces/_template/
+# NOTE: session-notes (.session-notes, .session-notes.d/, .session-notes.shared.md) and
+# /workspaces/* were removed from this managed block for this PEDAGOGICAL EXAMPLE so the full
+# COC workflow state (analyze → todos) is visible in the repo. A future loom /sync would restore them.
 # <<< coc:gitignore_additions <<<
