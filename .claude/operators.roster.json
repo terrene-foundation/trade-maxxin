@@ -1,0 +1,23 @@
+{
+  "genesis": {
+    "repo_owner": "PLACEHOLDER-terrene-foundation",
+    "repo_owner_kind": "org",
+    "root_commit": "9153b7d087c8c999616e5186d3aeff0451b0e411",
+    "genesis_generation": 0
+  },
+  "persons": {
+    "pid-moistwet-680b062b": {
+      "display_id": "moistwet",
+      "role": "contributor",
+      "github_login": "moistwet",
+      "host_role": "human",
+      "keys": [
+        {
+          "type": "ssh",
+          "fingerprint": "SHA256:fMQYC+b/hzEzRYKPfFtfz4RCdUEdFVrJqZSxEvDNKEc",
+          "pubkey": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHwVrJPTT+aKB9z/XuExBDjmWkCWRLo3f83J/2cYIsDJ fashionmaxxin-coc-signing"
+        }
+      ]
+    }
+  }
+}
